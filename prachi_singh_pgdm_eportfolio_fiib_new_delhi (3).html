@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prachi Singh | PGDM ePortfolio — FIIB, New Delhi</title>
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+          },
+          colors: {
+            ivory: '#FAF9F6',
+            borderWarm: '#E5E2DC',
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            amberGold: {
+              700: '#B45309',
+              600: '#D97706',
+              100: '#FEF3C7',
+              50: '#FFFBEB',
+            },
+            teal: {
+              700: '#0F766E',
+              100: '#CCFBF1',
+              50: '#F0FDFA',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Strict layout container & balanced grid rules */
+    .portfolio-container {
+      max-width: 1140px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.35fr 0.65fr;
+        align-items: center;
+        gap: 48px;
+      }
+      .two-col-equal {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        align-items: stretch;
+      }
+    }
+
+    @media (max-width: 1023px) {
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .two-col-equal {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+    }
+
+    .projects-grid-aligned {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+  </style>
+</head>
+<body class="bg-ivory text-slate-700 font-sans antialiased selection:bg-amberGold-100 selection:text-navy-900">
+
+  <!-- Sticky Navigation Bar (Height: 72px) -->
+  <header class="sticky top-0 z-40 h-[72px] bg-white/95 backdrop-blur-md border-b border-borderWarm">
+    <div class="portfolio-container h-full flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3 group">
+        <img
+          id="nav-portrait"
+          src="WhatsApp Image 2026-10-07 at 8.20.25 PM_3.jpeg"
+          alt="Prachi Singh"
+          class="w-9 h-9 rounded-full object-cover object-top ring-1 ring-borderWarm group-hover:ring-amberGold-600 transition-all shrink-0"
+          onerror="this.onerror=null; this.src='https://placehold.co/96x96/0F172A/FAF9F6?text=PS';"
+        />
+        <div class="leading-tight">
+          <span class="font-serif font-bold text-navy-900 block text-base tracking-tight">Prachi Singh</span>
+          <span class="text-[11px] text-slate-500 font-medium block">FIIB PGDM ePortfolio</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-navy-900 transition-colors">About</a>
+        <a href="#experience" class="hover:text-navy-900 transition-colors">Experience</a>
+        <a href="#projects" class="hover:text-navy-900 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-navy-900 transition-colors">Skills</a>
+        <a href="#certifications" class="hover:text-navy-900 transition-colors">Certifications</a>
+        <a href="#contact" class="h-10 px-4 rounded-xl bg-navy-900 text-white hover:bg-amberGold-700 transition-colors inline-flex items-center justify-center font-semibold">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden w-10 h-10 rounded-xl border border-borderWarm text-navy-900 hover:bg-ivory inline-flex items-center justify-center">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-b border-borderWarm bg-white px-6 py-4 space-y-2 shadow-lg">
+      <a href="#about" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ivory">About</a>
+      <a href="#experience" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ivory">Experience</a>
+      <a href="#projects" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ivory">Projects</a>
+      <a href="#skills" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ivory">Skills</a>
+      <a href="#certifications" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ivory">Certifications</a>
+      <a href="#contact" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold bg-navy-900 text-white text-center">Contact</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION (Symmetrical 2-Column Alignment) -->
+  <section id="home" class="bg-white border-b border-borderWarm py-14 sm:py-20">
+    <div class="portfolio-container">
+      <div class="hero-grid">
+        
+        <!-- Left Column: Identity, Positioning, Target Roles & Uniform CTAs -->
+        <div class="space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amberGold-50 border border-amberGold-100 text-xs font-semibold text-amberGold-700">
+            <span class="w-2 h-2 rounded-full bg-amberGold-600"></span>
+            <span>PGDM &mdash; Marketing &amp; Business Analytics &middot; FIIB, New Delhi</span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="font-serif text-4xl sm:text-5xl font-bold text-navy-900 tracking-tight leading-tight">
+              Prachi Singh
+            </h1>
+            <p class="text-lg sm:text-xl font-medium text-slate-700 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Bridging data-backed consumer insights with brand strategy and growth execution.
+            </p>
+          </div>
+
+          <!-- Target Roles & Location Bar -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 pt-1">
+            <span class="px-3.5 py-1.5 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-semibold">
+              Brand &amp; Growth Strategist
+            </span>
+            <span class="px-3.5 py-1.5 rounded-xl bg-teal-50 border border-teal-100 text-teal-700 text-xs sm:text-sm font-semibold">
+              Brand Manager
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-slate-600">
+              <svg class="w-4 h-4 text-amberGold-700 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Delhi NCR, India</span>
+            </span>
+          </div>
+
+          <!-- Horizontally Aligned Uniform CTA Buttons (Height: 46px) -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="#projects" class="h-[46px] px-5 rounded-xl bg-navy-900 text-white text-sm font-semibold hover:bg-amberGold-700 transition-colors inline-flex items-center justify-center gap-2 shadow-sm">
+              <span>View Case Studies</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/prachi-singh-203116256/" target="_blank" rel="noopener noreferrer" class="h-[46px] px-5 rounded-xl bg-white border border-borderWarm text-navy-900 text-sm font-semibold hover:border-navy-900 transition-colors inline-flex items-center justify-center gap-2">
+              <svg class="w-4 h-4 text-[#0A66C2]" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+            <a href="#contact" class="h-[46px] px-5 rounded-xl bg-ivory border border-borderWarm text-navy-900 text-sm font-semibold hover:border-amberGold-600 transition-colors inline-flex items-center justify-center gap-2">
+              <span>Contact Me</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Centered Circular Portrait (260px x 260px) + Subtle Replace Photo Button -->
+        <div class="flex flex-col items-center justify-center space-y-4">
+          <div class="w-[260px] h-[260px] rounded-full overflow-hidden border-4 border-ivory ring-1 ring-borderWarm shadow-md bg-slate-100 shrink-0">
+            <img
+              id="hero-portrait"
+              src="WhatsApp Image 2026-10-07 at 8.20.25 PM_3.jpeg"
+              alt="Prachi Singh — PGDM Student at FIIB, New Delhi"
+              style="object-fit: cover; object-position: top center;"
+              class="w-full h-full"
+              onerror="this.onerror=null; this.src='https://placehold.co/520x520/0F172A/FAF9F6?text=Prachi+Singh';"
+            />
+          </div>
+
+          <div class="text-center">
+            <input type="file" id="photo-upload-input" accept="image/*" class="hidden" onchange="handlePhotoSwap(event)" />
+            <button
+              type="button"
+              onclick="document.getElementById('photo-upload-input').click()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-ivory border border-borderWarm text-xs font-medium text-slate-600 hover:border-navy-900 hover:text-navy-900 transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5 text-amberGold-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <span>Replace Photo</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT & ACADEMIC CREDENTIALS SECTION (Equal-Height 2-Column Grid) -->
+  <section id="about" class="py-16">
+    <div class="portfolio-container space-y-8">
+      <div class="space-y-1.5">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberGold-700">01 &middot; Profile &amp; Education</span>
+        <h2 class="font-serif text-3xl font-bold text-navy-900">About &amp; Academic Credentials</h2>
+      </div>
+
+      <div class="two-col-equal">
+        <!-- Left Card: Executive Summary -->
+        <div class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-5 shadow-sm">
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-navy-900">
+              <span class="w-2 h-2 rounded-full bg-amberGold-600"></span>
+              <span>Executive Summary</span>
+            </div>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              Second-year management student at the <strong class="text-navy-900">Fortune Institute of International Business (FIIB), New Delhi</strong>, combining brand positioning strategy, social media and SEO execution, and empirical customer analytics to solve commercial growth problems.
+            </p>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              Experienced across retail brand audits, organic search optimization, social media campaign execution, and statistical modeling in Python and SQL&mdash;turning complex consumer and operational signals into clear managerial recommendations.
+            </p>
+          </div>
+          <div class="pt-4 border-t border-borderWarm flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-lg bg-ivory border border-borderWarm text-xs font-semibold text-navy-900">Consumer Behavior</span>
+            <span class="px-3 py-1 rounded-lg bg-ivory border border-borderWarm text-xs font-semibold text-navy-900">Brand Strategy</span>
+            <span class="px-3 py-1 rounded-lg bg-ivory border border-borderWarm text-xs font-semibold text-navy-900">Business Analytics</span>
+          </div>
+        </div>
+
+        <!-- Right Card: Academic Credentials (Strictly PGDM & BBA only, no CGPA, no Class X/XII) -->
+        <div class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-5 shadow-sm">
+          <div class="space-y-5">
+            <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-navy-900">
+              <span class="w-2 h-2 rounded-full bg-teal-700"></span>
+              <span>Academic Credentials</span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-xl bg-ivory border border-borderWarm space-y-1">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-amberGold-700">Batch 2026&ndash;2028</span>
+                  <span class="text-xs font-semibold text-slate-500">Roll No. 26PGDM147</span>
+                </div>
+                <h3 class="font-serif font-bold text-navy-900 text-base sm:text-lg leading-snug">
+                  Post Graduate Diploma in Management (PGDM)
+                </h3>
+                <p class="text-xs sm:text-sm font-semibold text-slate-800">
+                  Specialization: Marketing &amp; Business Analytics
+                </p>
+                <p class="text-xs sm:text-sm text-slate-600">
+                  Fortune Institute of International Business (FIIB), New Delhi
+                </p>
+              </div>
+
+              <div class="p-4 rounded-xl bg-ivory border border-borderWarm space-y-1">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-teal-700">2022&ndash;2025</span>
+                  <span class="text-xs font-semibold text-slate-500">Undergraduate Degree</span>
+                </div>
+                <h3 class="font-serif font-bold text-navy-900 text-base sm:text-lg leading-snug">
+                  Bachelor of Business Administration (BBA)
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600">
+                  United College of Education, Greater Noida (GGSIPU)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. EXPERIENCE & LEADERSHIP TIMELINE (Aligned 2x2 Grid of Equal-Height Cards) -->
+  <section id="experience" class="pb-16">
+    <div class="portfolio-container space-y-8">
+      <div class="space-y-1.5">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberGold-700">02 &middot; Experience</span>
+        <h2 class="font-serif text-3xl font-bold text-navy-900">Experience &amp; Campus Leadership</h2>
+      </div>
+
+      <div class="two-col-equal">
+        <!-- Card 1: Caterspoint -->
+        <article class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-4 shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-amberGold-50 border border-amberGold-100 text-amberGold-700 text-xs font-semibold">
+                March 2026 &ndash; June 2026
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Internship</span>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-navy-900 text-lg">Social Media Marketing Intern</h3>
+              <p class="text-sm font-semibold text-amberGold-700 mt-0.5">Caterspoint</p>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Executed social media content planning, audience engagement initiatives, and digital brand visibility campaigns.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Brand Visibility &middot; Content Execution
+          </div>
+        </article>
+
+        <!-- Card 2: Acharya Ganesh -->
+        <article class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-4 shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-ivory border border-borderWarm text-navy-900 text-xs font-semibold">
+                June 2024 &ndash; November 2024
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Internship</span>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-navy-900 text-lg">SEO &amp; Content Creation Intern</h3>
+              <p class="text-sm font-semibold text-amberGold-700 mt-0.5">Acharya Ganesh</p>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Executed local SEO strategies, on-page/off-page optimization, keyword research via Google Analytics &amp; Google Search Console, and produced trend-driven Instagram Reels &amp; product shoots.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Local SEO &middot; Google Analytics &amp; Search Console
+          </div>
+        </article>
+
+        <!-- Card 3: Internshala -->
+        <article class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-4 shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-teal-50 border border-teal-100 text-teal-700 text-xs font-semibold">
+                April 2024 &ndash; May 2024
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Campus Outreach</span>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-navy-900 text-lg">Student Campus Ambassador</h3>
+              <p class="text-sm font-semibold text-teal-700 mt-0.5">Internshala</p>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Led campus and digital outreach campaigns to drive student internship registrations and peer career readiness.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Student Engagement &middot; Campus Marketing
+          </div>
+        </article>
+
+        <!-- Card 4: United College of Education -->
+        <article class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-4 shadow-sm">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-ivory border border-borderWarm text-navy-900 text-xs font-semibold">
+                May 2023 &ndash; May 2025
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Leadership</span>
+            </div>
+            <div>
+              <h3 class="font-serif font-bold text-navy-900 text-lg">Student Coordinator</h3>
+              <p class="text-sm font-semibold text-navy-900 mt-0.5">United College of Education</p>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Coordinated academic seminars, workshops, and student-faculty initiatives across campus.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Event Operations &middot; Stakeholder Coordination
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. EVIDENCED PROJECTS & CASE STUDIES -->
+  <section id="projects" class="bg-white border-y border-borderWarm py-16">
+    <div class="portfolio-container space-y-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberGold-700">03 &middot; Portfolio Evidence</span>
+        <h2 class="font-serif text-3xl font-bold text-navy-900">Evidenced Projects &amp; Case Studies</h2>
+        <p class="text-sm text-slate-600">
+          Structured in <strong class="text-navy-900">Purpose &rarr; Process &rarr; Outcome</strong> format with clear attribution of individual contributions.
+        </p>
+      </div>
+
+      <!-- Centered Category Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5" role="tablist" aria-label="Filter Projects">
+        <button onclick="filterProjects('all')" data-filter="all" class="filter-btn active h-10 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-colors cursor-pointer">
+          All Projects (5)
+        </button>
+        <button onclick="filterProjects('marketing')" data-filter="marketing" class="filter-btn h-10 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-ivory border border-borderWarm text-slate-700 hover:border-navy-900 transition-colors cursor-pointer">
+          Marketing &amp; Brand
+        </button>
+        <button onclick="filterProjects('analytics')" data-filter="analytics" class="filter-btn h-10 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-ivory border border-borderWarm text-slate-700 hover:border-navy-900 transition-colors cursor-pointer">
+          Data Analytics
+        </button>
+        <button onclick="filterProjects('strategy')" data-filter="strategy" class="filter-btn h-10 px-4 rounded-xl text-xs sm:text-sm font-semibold bg-ivory border border-borderWarm text-slate-700 hover:border-navy-900 transition-colors cursor-pointer">
+          AI &amp; Strategy
+        </button>
+      </div>
+
+      <!-- Aligned Project Cards Grid -->
+      <div id="projects-grid" class="projects-grid-aligned">
+        <!-- Rendered by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. SKILLS & TOOLS SECTION (Symmetrical 2-Column Alignment) -->
+  <section id="skills" class="py-16">
+    <div class="portfolio-container space-y-8">
+      <div class="space-y-1.5">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberGold-700">04 &middot; Capabilities</span>
+        <h2 class="font-serif text-3xl font-bold text-navy-900">Skills &amp; Tools</h2>
+      </div>
+
+      <div class="two-col-equal">
+        <!-- Column 1: Core Marketing & Strategy Skills -->
+        <div class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-5 shadow-sm">
+          <div class="space-y-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-borderWarm">
+              <span class="w-9 h-9 rounded-xl bg-navy-900 text-white font-serif font-bold text-sm flex items-center justify-center shrink-0">01</span>
+              <div>
+                <h3 class="font-serif font-bold text-navy-900 text-lg">Core Marketing &amp; Strategy Skills</h3>
+                <p class="text-xs text-slate-500">Brand positioning, organic growth &amp; execution</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Brand Positioning &amp; STP Analysis</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Social Media Marketing &amp; Content Strategy</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Search Engine Optimization (On-Page, Off-Page &amp; Local SEO)</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Keyword Research &amp; Campaign Execution</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Google Ads</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Inbound &amp; Email Marketing</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Leadership, Team Coordination &amp; Project Management</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Analytics & Digital Tools -->
+        <div class="bg-white rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-5 shadow-sm">
+          <div class="space-y-4">
+            <div class="flex items-center gap-3 pb-3 border-b border-borderWarm">
+              <span class="w-9 h-9 rounded-xl bg-amberGold-700 text-white font-serif font-bold text-sm flex items-center justify-center shrink-0">02</span>
+              <div>
+                <h3 class="font-serif font-bold text-navy-900 text-lg">Analytics &amp; Digital Tools</h3>
+                <p class="text-xs text-slate-500">Data modeling, web intelligence &amp; version control</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Python (Pandas, Statsmodels, Scikit-learn, Seaborn)</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">SQL &amp; SQLite</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Google Analytics</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Google Search Console</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">GitHub</span>
+              <span class="px-3.5 py-2 rounded-xl bg-ivory border border-borderWarm text-xs sm:text-sm font-medium text-navy-900">Google Colab</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CERTIFICATIONS SECTION (Clean Aligned 3-Column Grid) -->
+  <section id="certifications" class="bg-white border-y border-borderWarm py-16">
+    <div class="portfolio-container space-y-8">
+      <div class="space-y-1.5">
+        <span class="text-xs font-bold uppercase tracking-widest text-amberGold-700">05 &middot; Credentials</span>
+        <h2 class="font-serif text-3xl font-bold text-navy-900">Certifications</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <!-- Certification 1 -->
+        <article class="bg-ivory rounded-2xl border border-borderWarm p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-teal-50 border border-teal-100 text-teal-700 text-xs font-semibold">
+                LinkedIn Learning
+              </span>
+              <span class="text-xs font-medium text-slate-500">Nov 28, 2026</span>
+            </div>
+            <h3 class="font-serif font-bold text-navy-900 text-lg leading-snug">
+              GitHub Essential Training: 1 The Basics
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Verified repository management, version control workflows, and collaborative code documentation.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm space-y-1">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Certificate ID</span>
+            <code class="block text-[11px] bg-white border border-borderWarm p-2 rounded-lg text-slate-700 break-all font-mono">
+              a6c728cdf2b434f27212948238839b43e97bddee3258e387b783e8d34015d727
+            </code>
+          </div>
+        </article>
+
+        <!-- Certification 2 -->
+        <article class="bg-ivory rounded-2xl border border-borderWarm p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-amberGold-50 border border-amberGold-100 text-amberGold-700 text-xs font-semibold">
+                Digital Marketing
+              </span>
+              <span class="text-xs font-medium text-slate-500">Verified Credential</span>
+            </div>
+            <h3 class="font-serif font-bold text-navy-900 text-lg leading-snug">
+              Digital Marketing &amp; SEO/ASO Certification
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Search Engine Optimization, App Store Optimization, Google Ads, Inbound &amp; Email Marketing.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Growth &amp; Acquisition Fundamentals
+          </div>
+        </article>
+
+        <!-- Certification 3 -->
+        <article class="bg-ivory rounded-2xl border border-borderWarm p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-white border border-borderWarm text-navy-900 text-xs font-semibold">
+                Business Readiness
+              </span>
+              <span class="text-xs font-medium text-slate-500">Verified Credential</span>
+            </div>
+            <h3 class="font-serif font-bold text-navy-900 text-lg leading-snug">
+              E-Business &amp; Digital Productivity
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              Digital Business Strategy &amp; Workplace Productivity Credentials.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-borderWarm text-xs font-medium text-slate-500">
+            Digital Operations &amp; Execution
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT & FOOTER SECTION (Symmetrical 2-Column Layout) -->
+  <section id="contact" class="bg-navy-900 text-white py-16">
+    <div class="portfolio-container">
+      <div class="two-col-equal items-start">
+        
+        <!-- Left Column: Direct Clickable Contact Cards + Copy Email Button -->
+        <div class="space-y-6">
+          <div class="space-y-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-amberGold-100">06 &middot; Contact</span>
+            <h2 class="font-serif text-3xl font-bold text-white">Connect with Prachi Singh</h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Available for roles in Brand Management, Brand &amp; Growth Strategy, and Marketing Analytics.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <a href="mailto:singhprachi0530@gmail.com" class="p-4 rounded-2xl bg-navy-800 border border-slate-700/80 hover:border-amberGold-600 transition-colors flex items-start gap-3">
+              <svg class="w-5 h-5 text-amberGold-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <div class="min-w-0">
+                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">Email</span>
+                <span class="text-xs sm:text-sm font-semibold text-white block truncate mt-0.5">singhprachi0530@gmail.com</span>
+              </div>
+            </a>
+
+            <a href="https://www.linkedin.com/in/prachi-singh-203116256/" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-navy-800 border border-slate-700/80 hover:border-amberGold-600 transition-colors flex items-start gap-3">
+              <svg class="w-5 h-5 text-amberGold-600 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/>
+              </svg>
+              <div class="min-w-0">
+                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">LinkedIn</span>
+                <span class="text-xs sm:text-sm font-semibold text-white block truncate mt-0.5">/in/prachi-singh-203116256</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/singhprachi0530-hub" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl bg-navy-800 border border-slate-700/80 hover:border-amberGold-600 transition-colors flex items-start gap-3">
+              <svg class="w-5 h-5 text-amberGold-600 shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <div class="min-w-0">
+                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">GitHub</span>
+                <span class="text-xs sm:text-sm font-semibold text-white block truncate mt-0.5">singhprachi0530-hub</span>
+              </div>
+            </a>
+
+            <div class="p-4 rounded-2xl bg-navy-800 border border-slate-700/80 flex items-start gap-3">
+              <svg class="w-5 h-5 text-amberGold-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              <div class="min-w-0">
+                <span class="text-[11px] uppercase tracking-wider text-slate-400 block">Location</span>
+                <span class="text-xs sm:text-sm font-semibold text-white block mt-0.5">Delhi NCR, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <button onclick="copyEmail()" class="h-[46px] px-5 rounded-xl bg-amberGold-700 hover:bg-amberGold-600 text-white text-sm font-semibold transition-colors inline-flex items-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Recruiter Message Composer (mailto trigger) -->
+        <div class="bg-navy-800 rounded-2xl border border-slate-700 p-7 space-y-4">
+          <div>
+            <h3 class="font-serif font-bold text-xl text-white">Send a Recruiter Message</h3>
+            <p class="text-xs text-slate-300 mt-1">Opens your email client pre-addressed to Prachi Singh.</p>
+          </div>
+
+          <form onsubmit="sendRecruiterMail(event)" class="space-y-3.5">
+            <div>
+              <label for="recruiter-name" class="block text-xs font-semibold text-slate-300 mb-1">Your Name / Organization</label>
+              <input id="recruiter-name" type="text" required placeholder="e.g., Talent Acquisition, Brand Team" class="w-full h-11 px-3.5 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amberGold-600" />
+            </div>
+            <div>
+              <label for="recruiter-subject" class="block text-xs font-semibold text-slate-300 mb-1">Subject</label>
+              <input id="recruiter-subject" type="text" required value="Opportunity Discussion — Brand & Growth / Marketing Analytics" class="w-full h-11 px-3.5 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amberGold-600" />
+            </div>
+            <div>
+              <label for="recruiter-message" class="block text-xs font-semibold text-slate-300 mb-1">Message</label>
+              <textarea id="recruiter-message" rows="3" required placeholder="Hi Prachi, I reviewed your FIIB PGDM ePortfolio and would like to connect regarding..." class="w-full p-3.5 rounded-xl bg-navy-900 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-amberGold-600"></textarea>
+            </div>
+            <button type="submit" class="w-full h-[46px] px-5 rounded-xl bg-white text-navy-900 hover:bg-amberGold-100 text-sm font-bold transition-colors cursor-pointer">
+              Compose Email to Prachi
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Single-Row Footer -->
+      <footer class="mt-14 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+        <p>&copy; 2026 Prachi Singh &middot; PGDM (Marketing &amp; Business Analytics), FIIB New Delhi</p>
+        <p>Roll No. 26PGDM147 &middot; Batch 2026&ndash;2028</p>
+      </footer>
+    </div>
+  </section>
+
+  <!-- CASE STUDY EVIDENCE MODAL -->
+  <div id="case-modal" class="fixed inset-0 z-50 hidden bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-borderWarm p-6 sm:p-8 space-y-6">
+      <div class="flex items-start justify-between gap-4 border-b border-borderWarm pb-4">
+        <div>
+          <span id="modal-tag" class="inline-block px-3 py-1 rounded-lg bg-amberGold-50 text-amberGold-700 border border-amberGold-100 text-xs font-semibold mb-2"></span>
+          <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-navy-900 leading-snug"></h3>
+        </div>
+        <button onclick="closeModal()" aria-label="Close modal" class="w-10 h-10 rounded-xl bg-ivory border border-borderWarm hover:border-navy-900 text-navy-900 inline-flex items-center justify-center shrink-0 cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <div class="space-y-4 text-sm leading-relaxed">
+        <div class="p-4 rounded-2xl bg-ivory border border-borderWarm space-y-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-navy-900 block">Purpose</span>
+          <p id="modal-purpose" class="text-slate-700"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-ivory border border-borderWarm space-y-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-navy-900 block">Process</span>
+          <p id="modal-process" class="text-slate-700"></p>
+        </div>
+
+        <div id="modal-contrib-box" class="p-4 rounded-2xl bg-teal-50/70 border border-teal-100 space-y-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-700 block">Individual Contribution</span>
+          <p id="modal-contribution" class="text-slate-800"></p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-amberGold-50/80 border border-amberGold-100 space-y-1.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-amberGold-700 block">Outcome</span>
+          <p id="modal-outcome" class="text-slate-800"></p>
+        </div>
+      </div>
+
+      <div id="modal-links" class="flex flex-wrap items-center gap-3 pt-2 border-t border-borderWarm"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-navy-900 text-white text-xs sm:text-sm px-4 py-3 rounded-2xl shadow-lg border border-slate-700"></div>
+
+  <!-- Interactive Portfolio Logic -->
+  <script>
+    const projectsData = [
+      {
+        id: 'caterspoint',
+        category: 'marketing',
+        tag: 'Marketing & Brand · March 2026 – June 2026',
+        badge: 'Brand & Social Execution',
+        title: 'Social Media Marketing Internship — Caterspoint',
+        summary: 'Strengthened brand visibility, audience engagement, and social media presence for Caterspoint across digital channels.',
+        purpose: 'Strengthen brand visibility, audience engagement, and social media presence for Caterspoint across digital channels.',
+        process: 'Planned and executed social media content formats, tracked audience engagement cues, and aligned brand messaging with campaign goals.',
+        contribution: 'Executed social media content planning, audience engagement initiatives, and digital brand visibility deliverables during the March 2026 – June 2026 internship.',
+        outcome: 'Built structured social media deliverables and brand communication assets supporting Caterspoint\'s digital presence.',
+        links: []
+      },
+      {
+        id: 'ecommerce-dam',
+        category: 'analytics',
+        tag: 'Data Analytics · Individual Project',
+        badge: 'R² = 53.19% · n = 5,372',
+        title: 'E-Commerce Customer Order Frequency Analysis',
+        summary: 'Identified customer engagement, service, and demographic drivers of order frequency across 5,372 records using Python and SQLite.',
+        purpose: 'Identify key customer engagement, service, and demographic drivers of order frequency (OrderCount) for an online retailer and test whether coupon usage interacts with satisfaction.',
+        process: 'Cleaned 5,630 raw records to 5,372 valid observations in Python, built 16 diagnostic visualizations, estimated OLS multiple linear regression models (with and without interaction terms), and queried a two-table SQLite database (customer_profile & customer_activity) across 14 business queries.',
+        contribution: 'Sole individual author (Prachi Singh, Roll No. 26PGDM147) responsible for end-to-end data preparation, statistical modeling, SQLite database queries, and managerial recommendations.',
+        outcome: 'Explained 53.19% of order-frequency variance (R² = 0.5319), proved CouponUsed (β = +1.042, p < 0.001) and product category strongly associate with order frequency while the interaction term (p = 0.173) is non-significant, and highlighted complaint-recovery priority (churn rises from 10.93% to 31.67% among complainants).',
+        links: [
+          { label: 'GitHub Repository', url: 'https://github.com/singhprachi0530-hub/DAM-Individual-Assignment' },
+          { label: 'Google Colab Notebook', url: 'https://colab.research.google.com/drive/1y1mafymGPAgT-9CZWdkW9H36FMfcrd8h#scrollTo=kR2hP6zzOptb' }
+        ]
+      },
+      {
+        id: 'flight-delays',
+        category: 'analytics',
+        tag: 'Data Analytics · Learning Team 5',
+        badge: '2.32M Flights · Regression Lead',
+        title: 'Airline Flight Delays & Operations Control Capstone',
+        summary: 'Analysed 2,321,137 US domestic flights (Sep–Dec 2025) to guide Operations Control Centre schedule buffer allocation.',
+        purpose: 'Diagnose when, where, and why US domestic flights run late so an airline Operations Control Centre (OCC) can allocate spare aircraft, standby crew, and schedule buffers effectively.',
+        process: 'Analysed 2,321,137 flights (Sep–Dec 2025) using Python (pandas, statsmodels OLS, scikit-learn PCA) and SQLite.',
+        contribution: 'Solely owned Sections 6.1–6.4 & 8.5—building simple and multiple linear regression models and running "what-if" operational delay predictions, distinct from teammates\' data cleaning, EDA, and SQL/PCA work.',
+        outcome: 'Proved departure delays pass through nearly 1:1 to arrival (β = 1.019), each extra taxi-out minute adds 0.79 minutes of arrival delay, and long routes recover only ~2 minutes per 1,000 miles—supporting a +10-minute afternoon/evening turn-buffer pilot.',
+        links: [
+          { label: 'GitHub Repository', url: 'https://github.com/vishonikachoudhary-pixel/Team5-DAM-Capstone-Flight-Delays' }
+        ]
+      },
+      {
+        id: 'stp-audit',
+        category: 'marketing',
+        tag: 'Marketing & Brand · Individual Audit',
+        badge: 'Retail STP Audit',
+        title: 'Comparative Brand Positioning & STP Audit (Zara, H&M & UNIQLO)',
+        summary: 'Comparative retail positioning audit across three global apparel brands at Ambience Mall, Vasant Kunj, New Delhi.',
+        purpose: 'Evaluate how three competing international fashion retailers differentiate for overlapping urban shoppers at Ambience Mall, Vasant Kunj, New Delhi.',
+        process: 'Applied the Segmentation, Targeting, and Positioning (STP) framework, benchmarked price ladders, audited store atmospherics and visual communication cues, and tested AI hypotheses against retail field criteria.',
+        contribution: 'Sole author (Prachi Singh, Roll No. 26PGDM147) of the comparative STP positioning report, price-ladder matrices, and perceptual positioning map analysis.',
+        outcome: 'Established UNIQLO as having the sharpest, most defensible positioning ("Functional Everyday Clothing") anchored in fabric technologies (AIRism, DRY-EX, Supima Cotton), distinct from Zara\'s trend-led fashion and H&M\'s accessible variety.',
+        links: []
+      },
+      {
+        id: 'starbucks-ai',
+        category: 'strategy',
+        tag: 'AI & Strategy · Learning Team 06',
+        badge: 'IPES & Prototype Lead',
+        title: 'Starbucks India — AI Decision-Support Prototype',
+        summary: 'IPES-led decision-support framework and four-prototype AI evaluation addressing store profitability and customer experience.',
+        purpose: 'Address store-level profitability pressure for Starbucks India (prime-location rent, long customer dwell-times, and local specialty café competition) without compromising customer experience.',
+        process: 'Applied the IPES (Insights–Problem–Evidence–Solution) framework with human-governed evidence boundaries across Learning Team 06.',
+        contribution: 'Built and benchmarked ChatGPT GPT 1 ("Profitability Assistant 1"), focused on daily store profitability checklists and food-waste heuristics, alongside team prototypes.',
+        outcome: 'Produced a 14-slide executive decision-support deck and comparative 4-prototype evaluation matrix enforcing human-in-the-loop managerial sign-off.',
+        links: []
+      }
+    ];
+
+    function renderProjects(filter = 'all') {
+      const grid = document.getElementById('projects-grid');
+      const filtered = filter === 'all'
+        ? projectsData
+        : projectsData.filter(p => p.category === filter);
+
+      grid.innerHTML = filtered.map(project => `
+        <article class="bg-ivory rounded-2xl border border-borderWarm p-7 flex flex-col justify-between space-y-6 hover:border-navy-900/40 hover:shadow-md transition-all">
+          <div class="space-y-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="px-3 py-1 rounded-lg bg-white border border-borderWarm text-xs font-semibold text-navy-900">
+                ${project.tag}
+              </span>
+              <span class="text-xs font-bold text-amberGold-700">
+                ${project.badge}
+              </span>
+            </div>
+
+            <h3 class="font-serif text-xl font-bold text-navy-900 leading-snug">
+              ${project.title}
+            </h3>
+
+            <p class="text-sm text-slate-600 leading-relaxed">
+              ${project.summary}
+            </p>
+          </div>
+
+          <!-- Uniform Baseline Action Row -->
+          <div class="pt-4 border-t border-borderWarm flex flex-wrap items-center justify-between gap-3">
+            <button onclick="openModal('${project.id}')" class="h-10 px-4 rounded-xl bg-navy-900 text-white text-xs sm:text-sm font-semibold hover:bg-amberGold-700 transition-colors inline-flex items-center justify-center cursor-pointer">
+              Read Full Case Study
+            </button>
+
+            ${project.links.length > 0 ? `
+              <a href="${project.links[0].url}" target="_blank" rel="noopener noreferrer" class="h-10 px-3.5 rounded-xl bg-white border border-borderWarm text-xs font-semibold text-navy-900 hover:border-amberGold-600 transition-colors inline-flex items-center justify-center gap-1">
+                <span>View Repo</span>
+                <span>&nearr;</span>
+              </a>
+            ` : `
+              <span class="text-xs font-medium text-slate-400">FIIB Portfolio Record</span>
+            `}
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterProjects(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.remove('bg-ivory', 'text-slate-700', 'border', 'border-borderWarm');
+          btn.classList.add('bg-navy-900', 'text-white');
+        } else {
+          btn.classList.remove('bg-navy-900', 'text-white');
+          btn.classList.add('bg-ivory', 'text-slate-700', 'border', 'border-borderWarm');
+        }
+      });
+      renderProjects(category);
+    }
+
+    function openModal(projectId) {
+      const p = projectsData.find(item => item.id === projectId);
+      if (!p) return;
+
+      document.getElementById('modal-tag').textContent = p.tag;
+      document.getElementById('modal-title').textContent = p.title;
+      document.getElementById('modal-purpose').textContent = p.purpose;
+      document.getElementById('modal-process').textContent = p.process;
+      document.getElementById('modal-contribution').textContent = p.contribution;
+      document.getElementById('modal-outcome').textContent = p.outcome;
+
+      const linksContainer = document.getElementById('modal-links');
+      if (p.links.length > 0) {
+        linksContainer.innerHTML = p.links.map(l => `
+          <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="h-10 px-4 rounded-xl bg-navy-900 text-white text-xs font-semibold hover:bg-amberGold-700 transition-colors inline-flex items-center justify-center gap-1.5">
+            <span>${l.label}</span>
+            <span>&nearr;</span>
+          </a>
+        `).join('');
+      } else {
+        linksContainer.innerHTML = `<span class="text-xs text-slate-500">Verified in FIIB PGDM academic and internship records.</span>`;
+      }
+
+      document.getElementById('case-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('case-modal').classList.add('hidden');
+    }
+
+    function handlePhotoSwap(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const heroImg = document.getElementById('hero-portrait');
+        const navImg = document.getElementById('nav-portrait');
+        if (heroImg) heroImg.src = e.target.result;
+        if (navImg) navImg.src = e.target.result;
+        showToast('Portrait updated locally.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function sendRecruiterMail(event) {
+      event.preventDefault();
+      const name = document.getElementById('recruiter-name').value.trim();
+      const subject = document.getElementById('recruiter-subject').value.trim();
+      const message = document.getElementById('recruiter-message').value.trim();
+      const fullBody = `From: ${name}\n\n${message}`;
+      window.location.href = `mailto:singhprachi0530@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(fullBody)}`;
+    }
+
+    document.getElementById('case-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'case-modal') closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      });
+    });
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+
+    function copyEmail() {
+      const temp = document.createElement('textarea');
+      temp.value = 'singhprachi0530@gmail.com';
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        showToast('Email copied: singhprachi0530@gmail.com');
+      } catch (err) {
+        showToast('Email: singhprachi0530@gmail.com');
+      }
+      document.body.removeChild(temp);
+    }
+
+    renderProjects('all');
+  </script>
+</body>
+</html>
